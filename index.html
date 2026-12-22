@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f2e8">
+  <title>몽글 숲 — 캐릭터 키우기</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="enhance.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-icon">✦</span><div><strong>몽글 숲</strong><small>COZY PET GARDEN</small></div></div>
+      <div class="wallet"><span class="coin">✦</span><b id="coins">0</b><span>코인</span></div>
+    </header>
+    <section class="intro"><div class="eyebrow">✿ &nbsp; MY LITTLE GARDEN</div><h1>나의 몽글 정원</h1><p>작은 친구와 함께 하루하루 성장해요.</p></section>
+    <div class="layout">
+      <section class="garden" aria-label="캐릭터 정원">
+        <svg class="landscape" viewBox="0 0 700 490" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b9d7ce"/><stop offset="1" stop-color="#f7e8bc"/></linearGradient><linearGradient id="grass" x2="0" y2="1"><stop stop-color="#9cbb80"/><stop offset="1" stop-color="#678e65"/></linearGradient></defs>
+          <path fill="url(#sky)" d="M0 0h700v490H0z"/><circle cx="551" cy="87" r="43" fill="#fff0be" opacity=".85"/>
+          <g fill="#fff8df" opacity=".7"><path d="M53 92c-5-13 13-24 25-17 8-23 39-22 48-2 20-5 34 4 36 19z"/><path d="M382 54c-3-10 9-17 18-13 9-19 32-17 40-1 16-3 26 5 28 14z"/></g>
+          <path d="M0 227Q80 134 172 202T345 192Q436 119 528 195T700 160V490H0z" fill="#8eac83"/>
+          <path d="M0 247Q100 192 213 232T420 222Q563 180 700 229V490H0z" fill="#759b72"/>
+          <g fill="#527c64"><path d="M-15 244l36-88 37 88zM12 235l31-78 32 78zM620 237l35-94 38 94zM650 243l34-82 37 82z"/></g>
+          <path d="M0 282Q150 243 309 269T700 259V490H0z" fill="url(#grass)"/>
+          <path d="M0 382Q174 322 340 370T700 343V490H0z" fill="#83a573" opacity=".65"/>
+          <g id="flowers"></g>
+        </svg>
+        <div class="garden-tag"><span class="dot"></span> <span id="sceneLabel">집</span></div>
+        <div class="pet-area" id="petArea">
+          <svg class="pet" viewBox="0 0 300 285" aria-label="세맘 사람 캐릭터" role="img" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="body" x2=".25" y2="1"><stop stop-color="#fff6df"/><stop offset="1" stop-color="#f0c995"/></linearGradient>
+    <linearGradient id="skin" x2=".3" y2="1"><stop stop-color="#ffe5ca"/><stop offset="1" stop-color="#f3bfa2"/></linearGradient>
+    <linearGradient id="outfit" x2=".2" y2="1"><stop stop-color="#94ac85"/><stop offset="1" stop-color="#557b68"/></linearGradient>
+  </defs>
+  <g class="pet-body">
+    <g id="crown" hidden><path d="M124 43l-3-17 16 8 13-18 13 18 16-8-3 17z" fill="#e9ad45" stroke="#a76d37" stroke-width="3" stroke-linejoin="round"/></g>
+    <path d="M75 91Q72 35 125 31q25-13 55 0 47 8 46 63l6 61q-18 12-39 4H98q-19 5-31-7z" fill="url(#body)" stroke="#ac8060" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M119 222l-4 31 19 3 10-34M156 222l10 34 19-3-4-31" fill="#f1bb9d" stroke="#a67560" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M115 246q-12 5-16 13-2 8 13 9l24-1q5-8-2-19zM185 246q12 5 16 13 2 8-13 9l-24-1q-5-8 2-19z" fill="#76564c" stroke="#5c423b" stroke-width="3"/>
+    <path d="M111 208l-4 24q17 7 37 1l6-18 6 18q20 6 37-1l-4-24z" fill="#526a70" stroke="#43555a" stroke-width="3"/>
+    <path d="M114 160q-17 4-25 23l-12 25q0 10 12 13 7 1 12-8l17-24M186 160q17 4 25 23l12 25q0 10-12 13-7 1-12-8l-17-24" fill="url(#outfit)" stroke="#496554" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M78 204q-10 8-7 16 4 8 13 4l11-10M222 204q10 8 7 16-4 8-13 4l-11-10" fill="url(#skin)" stroke="#a67560" stroke-width="3" stroke-linecap="round"/>
+    <path d="M114 159q36-12 72 0l7 54q-43 13-86 0z" fill="url(#outfit)" stroke="#496554" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M132 157l18 15 18-15" fill="#f9e9ca" stroke="#496554" stroke-width="3"/>
+    <path d="M150 174v36" stroke="#d7dfb6" stroke-width="3"/><g fill="#e6c782"><circle cx="155" cy="181" r="2.5"/><circle cx="155" cy="194" r="2.5"/></g>
+    <path d="M133 143v19q17 13 34 0v-19" fill="url(#skin)" stroke="#a67560" stroke-width="3"/>
+    <ellipse cx="82" cy="106" rx="11" ry="15" fill="url(#skin)" stroke="#a67560" stroke-width="3"/>
+    <ellipse cx="218" cy="106" rx="11" ry="15" fill="url(#skin)" stroke="#a67560" stroke-width="3"/>
+    <path d="M83 92q0-50 67-51 67 1 67 51v24q-4 41-67 48-63-7-67-48z" fill="url(#skin)" stroke="#a67560" stroke-width="3.5"/>
+    <ellipse cx="101" cy="124" rx="12" ry="6" fill="#e99487" opacity=".65"/><ellipse cx="199" cy="124" rx="12" ry="6" fill="#e99487" opacity=".65"/>
+    <g class="eyes" fill="#594437"><ellipse cx="119" cy="105" rx="8" ry="12"/><ellipse cx="181" cy="105" rx="8" ry="12"/><g fill="#fff8e7"><circle cx="121" cy="101" r="2.5"/><circle cx="183" cy="101" r="2.5"/></g></g>
+    <path d="M141 131q9 9 18 0" fill="none" stroke="#91594c" stroke-width="3" stroke-linecap="round"/>
+    <path d="M79 99Q72 66 91 44q16-19 39-17 20-12 43-2 48 7 49 64l-10 14-7-28q-23 3-41-20-14 27-47 34l9-19q-21 22-40 27l-4 15z" fill="url(#body)" stroke="#ac8060" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M96 64q9-19 29-25M172 38q17 3 29 17" fill="none" stroke="#ffffff" stroke-opacity=".42" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
+          <div class="shadow"></div>
+        </div>
+        <div class="speech" id="speech" aria-live="polite">오늘도 같이 놀자!</div>
+        <div class="garden-bottom"><span id="stage">🌱 아기 몽글</span><span id="gardenLevel">LV. 1</span></div>
+      </section>
+      <section class="panel">
+        <div class="panel-heading"><div><div class="eyebrow">캐릭터 정보</div><h2 id="petName">세맘</h2></div><button class="icon-button" id="rename" aria-label="이름 바꾸기" title="이름 바꾸기">✎</button></div>
+        <div class="xp-highlight">
+          <div class="level-line"><b id="level">레벨 1</b><span id="xpText">0 / 60 XP</span></div>
+          <div class="xp-caption">성장 경험치 <strong id="xpPercent">0%</strong></div>
+          <div class="track xp" id="xpProgress" role="progressbar" aria-label="성장 경험치" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="xpBar"></i></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><div><span>🍎 포만감</span><b id="foodText"></b></div><div class="track"><i id="foodBar" class="food"></i></div></div>
+          <div class="stat"><div><span>♥ 행복</span><b id="happyText"></b></div><div class="track"><i id="happyBar" class="happy"></i></div></div>
+          <div class="stat"><div><span>⚡ 체력</span><b id="energyText"></b></div><div class="track"><i id="energyBar" class="energy"></i></div></div>
+        </div>
+      </section>
+    </div>
+    <section class="random-event" id="randomEvent" hidden aria-labelledby="eventTitle">
+      <div class="eyebrow">SURPRISE EVENT</div><h2 id="eventTitle"></h2>
+      <p id="eventDescription"></p><div id="eventChoices" class="event-choices"></div>
+    </section>
+    <section class="actions"><div class="section-title"><div><div class="eyebrow">DAILY CARE</div><h2>함께하기</h2></div><span>행동을 선택해 돌봐주세요</span></div>
+      <div class="fever-banner" id="feverBanner" role="status"><div><strong id="feverTitle">⚡ 피버타임 대기 중</strong><small id="feverInfo">일용직 근무 시 20% 확률 · 20초간 일당 3배</small></div><b id="feverClock"></b></div>
+      <div class="action-grid">
+        <button class="action" data-action="feed"><span class="action-icon peach">🍚</span><strong>밥 먹기</strong><small>포만감 +20 · 5코인</small></button>
+        <button class="action" data-action="rest"><span class="action-icon blue">🌙</span><strong>잠자기</strong><small>체력 +25 · 포만감 −5</small></button>
+        <button class="action" data-action="train"><span class="action-icon gold">🧸</span><strong>아이 돌보기</strong><small>경험치 +18 · 행복 +12 · 체력 −15</small></button>
+        <button class="action" data-action="work"><span class="action-icon peach">🧰</span><strong>일용직 뛰기</strong><small id="workReward">코인 +15 · 체력 −20 · 포만감 −6 · 행복 −5</small></button>
+      </div>
+    </section>
+    <section class="enhancement" aria-labelledby="enhanceTitle">
+      <div class="enhance-heading"><div><div class="eyebrow">ENHANCEMENT</div><h2 id="enhanceTitle">✨ 캐릭터 강화</h2></div><span id="enhanceBadge">+0</span></div>
+      <div class="appearance-label">현재 외형 <strong id="appearanceName">기본 모습</strong></div>
+      <p>코인을 사용해 캐릭터를 강화하세요. 성공하면 강화 단계와 아이 돌보기 경험치가 올라가요.</p>
+      <p>강화 단계가 1 오를 때마다 일용직 기본 일당이 15코인씩 늘어요.</p>
+      <div class="enhance-details"><div><small>성공 확률</small><strong id="enhanceChance">100%</strong></div><div><small>필요 코인</small><strong id="enhanceCost">10</strong></div><div><small>아이 돌보기 추가 XP</small><strong id="enhanceBonus">+0</strong></div></div>
+      <div id="successBonus" class="recover-info"></div>
+      <button id="enhanceButton" type="button">✨ 강화하기</button>
+      <div class="awakening-controls"><button id="awakenButton" type="button" disabled>✦ 각성하기</button><div id="awakenInfo">+10 강화 달성 시 최대 5단계까지 각성할 수 있어요. 실패하면 각성 Lv.0으로 초기화되며 복구할 수 없어요.</div></div>
+      <button id="recoverButton" type="button" disabled>↩ 강화 복구</button>
+      <div id="recoverInfo" class="recover-info">복구 가격은 이전 강화 단계 × 100코인이에요.</div>
+      <div id="enhanceResult" role="status" aria-live="polite">강화 실패 시 레벨 1, 강화 +1로 초기화되고 외형도 +1 모습으로 돌아가요.</div>
+    </section>
+    <section class="journal"><div><div class="eyebrow">GARDEN NOTES</div><h2>성장 기록</h2></div><ul id="log" aria-live="polite"></ul></section>
+    <footer>✿ 몽글 숲 · 진행 상황은 이 브라우저에 자동 저장돼요.</footer>
+  </main>
+  <dialog id="nameDialog"><form id="nameForm"><h2>친구 이름 바꾸기</h2><label for="nameInput">새 이름 (최대 12자)</label><input id="nameInput" maxlength="12" required><div class="dialog-actions"><button type="button" id="cancelName">취소</button><button type="submit">저장</button></div></form></dialog>
+  <script src="scenes.js"></script>
+  <script src="game.js"></script>
+  <script src="appearance.js"></script>
+  <script src="enhance.js"></script>
+  <script src="events.js"></script>
+</body>
+</html>
