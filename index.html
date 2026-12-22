@@ -59,12 +59,13 @@
   </g>
 </svg>
           <div class="shadow"></div>
+          <div class="child-figure" id="childFigure"></div>
         </div>
         <div class="speech" id="speech" aria-live="polite">오늘도 같이 놀자!</div>
         <div class="garden-bottom"><span id="stage">🌱 아기 몽글</span><span id="gardenLevel">LV. 1</span></div>
       </section>
       <section class="panel">
-        <div class="panel-heading"><div><div class="eyebrow">캐릭터 정보</div><h2 id="petName">세맘</h2></div><button class="icon-button" id="rename" aria-label="이름 바꾸기" title="이름 바꾸기">✎</button></div>
+        <div class="panel-heading"><div><div class="eyebrow">캐릭터 정보</div><h2 id="petName">세맘</h2><div id="childAge" class="child-age">아이 나이 1세</div></div><button class="icon-button" id="rename" aria-label="이름 바꾸기" title="이름 바꾸기">✎</button></div>
         <div class="xp-highlight">
           <div class="level-line"><b id="level">레벨 1</b><span id="xpText">0 / 60 XP</span></div>
           <div class="xp-caption">성장 경험치 <strong id="xpPercent">0%</strong></div>
@@ -103,14 +104,25 @@
       <div id="recoverInfo" class="recover-info">복구 가격은 이전 강화 단계 × 100코인이에요.</div>
       <div id="enhanceResult" role="status" aria-live="polite">강화 실패 시 레벨 1, 강화 +1로 초기화되고 외형도 +1 모습으로 돌아가요.</div>
     </section>
+    <section class="cosmetic-shop" aria-labelledby="shopTitle">
+      <div class="section-title"><div><div class="eyebrow">STYLE SHOP</div><h2 id="shopTitle">외형 아이템 상점</h2></div><button id="defaultStyle" type="button">기본 외형</button></div>
+      <p>게임 내 1원 = 1코인이에요. 구매하면 전체 외형이 바뀌며, 구매한 외형은 언제든 장착할 수 있어요.</p>
+      <div id="shopItems" class="shop-items"></div>
+      <div class="section-title child-shop-title"><div><div class="eyebrow">CHILD STYLE</div><h2>아이 외형 아이템</h2></div><button id="defaultChildStyle" type="button">아이 기본 외형</button></div>
+      <div id="childShopItems" class="shop-items"></div>
+      <div id="shopMessage" role="status" aria-live="polite"></div>
+    </section>
     <section class="journal"><div><div class="eyebrow">GARDEN NOTES</div><h2>성장 기록</h2></div><ul id="log" aria-live="polite"></ul></section>
     <footer>✿ 몽글 숲 · 진행 상황은 이 브라우저에 자동 저장돼요.</footer>
   </main>
   <dialog id="nameDialog"><form id="nameForm"><h2>친구 이름 바꾸기</h2><label for="nameInput">새 이름 (최대 12자)</label><input id="nameInput" maxlength="12" required><div class="dialog-actions"><button type="button" id="cancelName">취소</button><button type="submit">저장</button></div></form></dialog>
   <script src="scenes.js"></script>
+  <script src="child.js"></script>
   <script src="game.js"></script>
+  <script src="cosmetic-art.js"></script>
   <script src="appearance.js"></script>
   <script src="enhance.js"></script>
   <script src="events.js"></script>
+  <script src="shop.js"></script>
 </body>
 </html>

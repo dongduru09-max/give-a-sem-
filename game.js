@@ -33,6 +33,8 @@ function render() {
   byId('coins').textContent = state.coins;
   byId('petName').textContent = state.name;
   byId('level').textContent = `레벨 ${state.level}`;
+  byId('childAge').textContent = `아이 나이 ${state.level}세`;
+  renderChild(state.level, state.equippedChildCosmetic);
   byId('gardenLevel').textContent = `LV. ${state.level}`;
   byId('xpText').textContent = `${state.xp} / ${required()} XP`;
   byId('xpBar').style.width = `${state.xp / required() * 100}%`;
